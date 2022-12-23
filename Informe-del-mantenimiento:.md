@@ -10,7 +10,7 @@ Al igual que el anterior, no existe grandes cambios a realizar, debido a que hem
 ## CPD
 CPD no encontró ningun código duplicado, asi que, no tenemos que realizar ningún cambio.
 
-##PMD
+## PMD
 Ha encontrado varios errores de estilo como los siguientes:
 
 Tendremos que realizar cambios para solucionarlo en la medida de lo posible.
