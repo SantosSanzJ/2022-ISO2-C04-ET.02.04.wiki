@@ -1,4 +1,4 @@
-Para mostrar un conjunto posible de casos de prueba que cumpla “each use” vamos a colocar en orden (Lados [0], Lados [1], Lados [2], Ángulos [0], Ángulos [1], Ángulos [2]).
+Los casos de prueba each use que hagamos serán los siguientes:
   | L1 | L2 | L3 | A1 | A2 | A3
 -- | -- | -- | -- | -- | -- | --
 Caso 1 | -10 | -10 | -10 | -10 | -10 | -10
