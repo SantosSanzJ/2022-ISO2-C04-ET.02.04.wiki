@@ -29,6 +29,9 @@ Hemos introducido documentación, sin embargo, no es del tipo JavaDoc, por lo ta
 * Queremos solucionar el mayor número de bugs posibles 
 
 ## Prioridad de los cambios y responsabilidad:
-
+* 1. JavaDoc consideramos que JavaDoc debe ser el primer cambio que se debe realizar, al no ser muy complicado y a ayudar a realizar los demás cambios, ya que tendra, documentación sobre el programa.
+Se encargara de realizarlo Gonzalo Prieto en la issue #1.
+* 2. PMD al ser cambios tan simples, se podrá realizar como segundo cambio. Se encargará de realizarlo Gonzalo Prieto en la issue #2.
+* 3. Los bugs encontrados por FindBugs, a pesar mp ser demasiado graves deben ser resueltos apra mejorar el rendimiento y la seguridad del producto. Se encargará de realizarlo
 
 # Estado después del mantenimiento
