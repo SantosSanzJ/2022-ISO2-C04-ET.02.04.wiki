@@ -1,0 +1,1 @@
+Para simplificar aproximamos los decimales al natural más cercano, lo que nos deja con un total de 1.000.000 *1.000.000*1.000.000*181*181*181 = **5,929741e+24 valores de prueba generados**.
